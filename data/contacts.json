@@ -1,0 +1,29 @@
+[
+    {
+        "id": "1",
+        "fullnmae": "Netanel",
+        "phone": "0529877708",
+        "tags": [
+            "string"
+        ],
+        "createdAt": "Date()"
+    },
+    {
+        "id": "2",
+        "fullnmae": "Moshe",
+        "phone": "0529879387",
+        "tags": [
+            "string"
+        ],
+        "createdAt": "Date()"
+    },
+    {
+        "id": "3",
+        "fullnmae": "Nissim",
+        "phone": "0529875104",
+        "tags": [
+            "string"
+        ],
+        "createdAt": "Date()"
+    }
+]
